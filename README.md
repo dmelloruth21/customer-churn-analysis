@@ -10,7 +10,7 @@
 
 ---
 
-## What This Project Is About
+## Project
 
 This is my first data project and the one where things started clicking for me. I wanted to work on something that felt like a real business problem, not just a clean textbook dataset. Customer churn made sense because almost every company deals with it, and the data is messy in ways that actually teach you something.
 
@@ -34,7 +34,6 @@ Nothing fancy. Just the fundamentals, used properly.
 
 ## The Data Was a Mess (And That Was the Point)
 
-Before any analysis, I had to work through a number of real data quality issues. This stage took longer than expected but was one of the most instructive parts of the project.
 
 - **Dropped useless columns:** `Unnamed: 0`, `security_no`, and `referral_id` contained no useful information.
 - **Fixed a mixed-type column:** `avg_frequency_login_days` had non-numeric values hiding in it. These were coerced to numeric, with errors replaced by the median.
@@ -120,7 +119,7 @@ Not pricing. Not competition. The basics.
 Just clone the repository and you are good to go. The dataset is included.
 
 ```bash
-git clone https://github.com/profpius/customer-churn-analysis.git
+git clone https://github.com/dmelloruth21/customer-churn-analysis
 cd customer-churn-analysis
 pip install -r requirements.txt
 jupyter notebook churn_analysis.ipynb
@@ -144,8 +143,3 @@ customer-churn-analysis/
 
 ---
 
-## A Note on Where I Am
-
-This is my first GitHub project and I am still building. There is a lot more I want to add to projects like this, including modelling, feature importance, and possibly a dashboard. I believe in documenting what I learn as I go rather than waiting until everything is polished.
-
-If you have feedback or want to connect, find me on [LinkedIn](https://linkedin.com/in/victor-pius-4061a9332).
