@@ -6,7 +6,7 @@
 ![Seaborn](https://img.shields.io/badge/Seaborn-Visualization-4C72B0)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
-**Author:** Pius Victor &nbsp;|&nbsp; March 2026
+
 
 ---
 
